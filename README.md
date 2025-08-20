@@ -6,3 +6,5 @@
 - 🌟 Web development experience with HTML, CSS and Javascript
 - 💡 Other frequented languages currently: Java, Python
 - 👯 I’m looking to collaborate on open-source projects!
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jodev00&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
