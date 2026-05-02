@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 I'm currently working on a retail stock checking + balancing app using Rust & SQLite
+- 🔭 I'm currently working on some fun projects over the summer, primarily in Rust and Python
 - 🌱 Currently learning Rust and SQL, with an emphasis on writing performant, scalable code
 - ⚡ I enjoy making games in Unity (C#) and Godot (GDSCcript), as well as participating in Game Jams!
 - 🌟 Web development experience with HTML, CSS and Javascript
